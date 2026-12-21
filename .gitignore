@@ -1,0 +1,4 @@
+# raw BehaviorSpace output (large; regenerate with replication/run_replication.bat)
+replication/output/
+.Rhistory
+.RData

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this model, please cite the article below."
+title: "From dawn to dusk: pedestrian traffic model of the Old Market Square in Poznań (NetLogo)"
+type: software
+license: MIT
+authors:
+  - family-names: Woźniak
+    given-names: Marcin
+    affiliation: "Adam Mickiewicz University, Poznań"
+preferred-citation:
+  type: article
+  title: "From dawn to dusk: daily fluctuations in pedestrian traffic in the city center"
+  authors:
+    - family-names: Woźniak
+      given-names: Marcin
+  journal: "Simulation"
+  volume: 100
+  issue: 3
+  start: 245
+  end: 263
+  year: 2024
+  doi: 10.1177/00375497231212543

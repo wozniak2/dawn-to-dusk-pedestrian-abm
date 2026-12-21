@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<!DOCTYPE experiments SYSTEM "behaviorspace.dtd">
+<experiments>
+  <experiment name="sunday" repetitions="10" sequentialRunOrder="true" runMetricsEveryStep="true">
+    <setup>random-seed behaviorspace-run-number
+setup
+setup</setup>
+    <go>go</go>
+    <timeLimit steps="54000"/>
+    <metric>mean-speed</metric>
+    <metric>agent-num</metric>
+    <metric>cum-hourly</metric>
+    <metric>cum-total</metric>
+    <metric>mean-time</metric>
+    <metric>inf</metric>
+    <metric>cr</metric>
+    <metric>n</metric>
+    <metric>deaths</metric>
+    <metric>h</metric>
+    <metric>m</metric>
+  </experiment>
+</experiments>

@@ -1,0 +1,3 @@
+"source","runs","peak_hour","peak_hour_mean_agents","max_agents","pedestrians_per_day","mean_speed_kmh","mean_time_in_area_min"
+"10 runs of 24 h (February 2022), used for the paper's figures",10,12,845.38,947.5,25322.4,3.89,9.89
+"1 run of 17.8 h with sim40o.nlogo (March 2023)",1,12,816.36,862,,3.57,12.19
